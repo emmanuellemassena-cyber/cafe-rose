@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Café rose</title>
+  </head>
+  <body>
+    <!--Entête avec le logo à gauche et le menu à droit-->
+
+    <header>
+      <!--Le containeur pour englober le logo et le menu-->
+      <div class="nav-container">
+        <!--Le logo est le nom du site-->
+        <h1 class="logo">CAFE <span> ROSE</span></h1>
+        <!--Le menu de notre site à droite-->
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Notre histoire</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Commander</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!--Première section: Image principale-->
+    <section class="hero">
+      <img src="a10.jpg" alt="Image de présentation de café" />
+    </section>
+
+    <!--Deuxième section: contenant le formulaire à gauche et la vidéo à droite-->
+    <section class="content-section">
+      <!--Conteneur pour englober le formulaire-->
+      <!--Formulaire-->
+      <div class="form-section">
+        <h2>Formulaire d'inscription</h2>
+        <form action="" method="post">
+          <label for="nom">Nom:</label>
+          <input type="text" id="nom" name="nom" required /> <br />
+
+          <label for="prenom">Prénom:</label>
+          <input type="text" id="prenom" name="prenom" required />
+
+          <label for="adresse">Adresse:</label>
+          <input type="text" id="adresse" name="" adresse required />
+
+          <label for="téléphone">Téléphone:</label>
+          <input type="tel" id="téléphone" name="téléphone" required />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" />
+
+          <label for="password">Mot de passe</label>
+          <input type="password" id="password" name="password" required />
+
+          <label for="cpassword">Confirmer le mot de passe:</label>
+          <input type="password" id="cpassword" name="cpassword" />
+
+          <button type="submit">S'inscrire</button>
+        </form>
+      </div>
+
+      <!--Vidéo-->
+      <div class="vidéo-section">
+        <video controls autoplay muted>
+          <source src="formation.mp4" type="video/mp4" />
+          Votre navigateur ne supporte pas la vidéo
+        </video>
+      </div>
+    </section>
+    <!--Pied de page-->
+    <footer>
+      <p>Ce site a été conçu dans le cadre du cours du SEO, DCLIC - 2026</p>
+    </footer>
+  </body>
+</html>
